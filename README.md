@@ -11,6 +11,8 @@
 - Always learning, and always shipping side projects like <a href="https://github.com/enzobreisc/releia">releia</a> and <a href="https://github.com/enzobreisc/trilha">trilha</a>.
 - Current stack: <b>Laravel</b>, <b>Inertia</b>, <b>React</b>, <b>TypeScript</b>, <b>Supabase</b>.
 
+<a href="https://enzobreisc.github.io/en/"><b>See my portfolio →</b></a>
+
 ---
 
 <h3>Featured projects</h3>
@@ -91,5 +93,6 @@ Desktop app to follow a study roadmap topic by topic, log study sessions and kee
 
 <h3>Let's connect</h3>
 
+- Portfolio: <b>[enzobreisc.github.io](https://enzobreisc.github.io/en/)</b>
 - Email: <b>[enzobreischatt3@gmail.com](mailto:enzobreischatt3@gmail.com)</b>
 - GitHub: <b>[@enzobreisc](https://github.com/enzobreisc)</b>
