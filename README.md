@@ -30,7 +30,7 @@ Mac app that turns the physical books you read into data, all local and working 
 
 <img src="https://img.shields.io/badge/Laravel%2013-FF2D20?logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/NativePHP-4B5563" /> <img src="https://img.shields.io/badge/Inertia-9553E9?logo=inertia&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" />
 
-<a href="https://github.com/enzobreisc/releia"><b>View on GitHub →</b></a>
+<a href="https://enzobreisc.github.io/releia/"><b>Try the live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/enzobreisc/releia"><b>View on GitHub →</b></a>
 
 </td>
 <td width="50%" valign="top">
