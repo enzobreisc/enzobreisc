@@ -17,42 +17,21 @@
 
 <h3>Featured projects</h3>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://enzobreisc.github.io/releia/"><img src="assets/releia.png" width="100%" alt="releia: your reading history, as a heatmap" /></a>
 
-<h3><a href="https://github.com/enzobreisc/releia"><img src="https://raw.githubusercontent.com/enzobreisc/releia/main/public/icon.png" alt="" height="40" align="absmiddle" />&nbsp;releia</a></h3>
-
-Mac app that turns the physical books you read into data, all local and working offline.
-
-- <b>Library:</b> add books by ISBN or title, with shelves, tags and a reading queue.
-- <b>Reading:</b> sessions, progress and highlights per book, from the menu bar.
-- <b>Phone:</b> installable PWA that shares the Mac's database over Tailscale, plus a lock screen widget.
-- <b>Stats:</b> heatmap, yearly recap and suggestions with the reason why.
-
-<img src="https://img.shields.io/badge/Laravel%2013-FF2D20?logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/NativePHP-4B5563" /> <img src="https://img.shields.io/badge/Inertia-9553E9?logo=inertia&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" />
+A Mac app that turns the physical books you read into data, all local and offline.<br/>
+<sub>Laravel 13 · NativePHP · Inertia · React · SQLite</sub>
 
 <a href="https://enzobreisc.github.io/releia/"><b>Try the live demo →</b></a> &nbsp;·&nbsp; <a href="https://github.com/enzobreisc/releia"><b>View on GitHub →</b></a>
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
-<h3><a href="https://github.com/enzobreisc/lance-a-lance"><img src="https://raw.githubusercontent.com/enzobreisc/lance-a-lance/main/public/favicon.svg" alt="" height="40" align="absmiddle" />&nbsp;lance a lance</a></h3>
+<a href="https://enzobreisc.github.io/lance-a-lance/"><img src="assets/lance-a-lance.png" width="100%" alt="lance a lance: where your games slip away" /></a>
 
-A chess game analyzer that shows where the advantage slipped away, running entirely in the browser.
-
-- <b>Import:</b> games from Lichess, Chess.com or a PGN file.
-- <b>Openings:</b> results for each one, by color and by variation.
-- <b>Analysis:</b> advantage chart, engine lines and accuracy for each side.
-- <b>Private:</b> no sign-up, games and analyses stay in your browser.
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/Stockfish-4B5563" /> <img src="https://img.shields.io/badge/IndexedDB-4B5563" />
+A chess game analyzer that shows where the advantage slipped away, running entirely in the browser.<br/>
+<sub>TypeScript · React · Vite · Stockfish · IndexedDB</sub>
 
 <a href="https://enzobreisc.github.io/lance-a-lance/"><b>Open the site →</b></a> &nbsp;·&nbsp; <a href="https://github.com/enzobreisc/lance-a-lance"><b>View on GitHub →</b></a>
-
-</td>
-</tr>
-</table>
 
 Also: <a href="https://github.com/enzobreisc/trilha"><b>trilha</b></a>, a desktop app to follow a study roadmap, log sessions and keep up with spaced reviews.
 
