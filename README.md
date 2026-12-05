@@ -5,11 +5,11 @@
 
 <h3>Welcome to my profile! A little bit about me:</h3>
 
-- Computer Science student at <b>Univali</b> (Universidade do Vale do Itajaí) and Full Stack Developer, focused on <b>Laravel</b>.
-- I build full web systems end to end: authentication, dashboards, business rules and APIs, with <b>Laravel</b> on the back-end and <b>React</b> on the front-end.
-- Also into desktop apps with <b>NativePHP</b>, local-first data with <b>SQLite</b>, and online checkout and payments.
-- Always learning, and always shipping side projects like <a href="https://github.com/enzobreisc/releia">releia</a> and <a href="https://github.com/enzobreisc/trilha">trilha</a>.
-- Current stack: <b>Laravel</b>, <b>Inertia</b>, <b>React</b>, <b>TypeScript</b>, <b>Supabase</b>.
+- Computer Science student at <b>Univali</b> (2026 – 2030) and Full Stack Developer.
+- Since February 2026 I work on an AI-assisted radiology reporting SaaS: report editor with voice dictation, <b>Next.js</b> APIs, <b>PostgreSQL</b> with <b>Supabase</b>, payments and automated tests in CI.
+- I also build web and desktop apps with <b>Laravel</b>, <b>React</b> and <b>NativePHP</b>.
+- Side projects: <a href="https://github.com/enzobreisc/releia">releia</a> and <a href="https://github.com/enzobreisc/lance-a-lance">lance a lance</a>.
+- Current stack: <b>Next.js</b>, <b>Laravel</b>, <b>React</b>, <b>TypeScript</b>, <b>PostgreSQL</b>, <b>Supabase</b>.
 
 <a href="https://enzobreisc.github.io/en/"><b>See my portfolio →</b></a>
 
@@ -37,22 +37,24 @@ Mac app that turns the physical books you read into data, all local and working 
 </td>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/enzobreisc/trilha"><img src="https://raw.githubusercontent.com/enzobreisc/trilha/main/public/icon.png" alt="" height="40" align="absmiddle" />&nbsp;trilha</a></h3>
+<h3><a href="https://github.com/enzobreisc/lance-a-lance"><img src="https://raw.githubusercontent.com/enzobreisc/lance-a-lance/main/public/favicon.svg" alt="" height="40" align="absmiddle" />&nbsp;lance a lance</a></h3>
 
-Desktop app to follow a study roadmap topic by topic, log study sessions and keep up with spaced reviews.
+A chess game analyzer that shows where the advantage slipped away, running entirely in the browser.
 
-- <b>Roadmaps:</b> import a JSON file, follow several at once and update from a newer file.
-- <b>Topics:</b> checklist, code signals, an AI prompt with review checks and an exercise without AI.
-- <b>Reviews:</b> finished topics come back after 7 and 30 days in a single queue.
-- <b>Sessions:</b> time log, contribution graph and streak, all keyboard first.
+- <b>Import:</b> games from Lichess, Chess.com or a PGN file.
+- <b>Openings:</b> results for each one, by color and by variation.
+- <b>Analysis:</b> advantage chart, engine lines and accuracy for each side.
+- <b>Private:</b> no sign-up, games and analyses stay in your browser.
 
-<img src="https://img.shields.io/badge/Laravel%2013-FF2D20?logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/NativePHP-4B5563" /> <img src="https://img.shields.io/badge/Inertia-9553E9?logo=inertia&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/Stockfish-4B5563" /> <img src="https://img.shields.io/badge/IndexedDB-4B5563" />
 
-<a href="https://github.com/enzobreisc/trilha"><b>View on GitHub →</b></a>
+<a href="https://enzobreisc.github.io/lance-a-lance/"><b>Open the site →</b></a> &nbsp;·&nbsp; <a href="https://github.com/enzobreisc/lance-a-lance"><b>View on GitHub →</b></a>
 
 </td>
 </tr>
 </table>
+
+Also: <a href="https://github.com/enzobreisc/trilha"><b>trilha</b></a>, a desktop app to follow a study roadmap, log sessions and keep up with spaced reviews.
 
 ---
 
@@ -61,10 +63,12 @@ Desktop app to follow a study roadmap topic by topic, log study sessions and kee
 <b>Back-end</b><br/>
 <img src="https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white" />
 <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" />
 
 <b>Front-end</b><br/>
@@ -85,6 +89,10 @@ Desktop app to follow a study roadmap topic by topic, log study sessions and kee
 <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white" />
+<img src="https://img.shields.io/badge/Pest-4B5563" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white" />
 
 <b>Other</b><br/>
 <img src="https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white" />
