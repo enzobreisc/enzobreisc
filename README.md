@@ -28,8 +28,6 @@ A chess game analyzer that shows where the advantage slipped away, running entir
 
 <a href="https://enzobreisc.github.io/lance-a-lance/"><b>Open the site →</b></a> &nbsp;·&nbsp; <a href="https://github.com/enzobreisc/lance-a-lance"><b>View on GitHub →</b></a>
 
-Also: <a href="https://github.com/enzobreisc/trilha"><b>trilha</b></a>, a desktop app to follow a study roadmap, log sessions and keep up with spaced reviews.
-
 ---
 
 <h3>Tech stack</h3>
