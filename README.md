@@ -30,10 +30,14 @@ A game where a PC and its dev travel through six eras of programming, from Assem
 
 <br/>
 
-<a href="https://enzobreisc.github.io/lance-a-lance/"><img src="assets/lance-a-lance.png" width="50%" alt="lance a lance: where your games slip away" /></a>
-
-<sub>A chess game analyzer that shows where the advantage slipped away, in the browser. TypeScript · React · Vite · Stockfish · IndexedDB</sub><br/>
+<table width="100%">
+<tr><td>
+<b><a href="https://enzobreisc.github.io/lance-a-lance/">lance a lance</a></b><br/>
+A chess game analyzer that shows where the advantage slipped away, running entirely in the browser.<br/>
+<sub>TypeScript · React · Vite · Stockfish · IndexedDB</sub><br/>
 <sub><a href="https://enzobreisc.github.io/lance-a-lance/">Open the site →</a> &nbsp;·&nbsp; <a href="https://github.com/enzobreisc/lance-a-lance">View on GitHub →</a></sub>
+</td></tr>
+</table>
 
 ---
 
