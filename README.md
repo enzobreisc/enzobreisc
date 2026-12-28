@@ -6,7 +6,7 @@ Full stack developer building web and desktop applications, from the database to
 
 Since February 2026 I work on an AI-assisted radiology reporting SaaS: report editor with voice dictation, Next.js APIs, PostgreSQL with Supabase, payments and automated tests in CI.
 
-I study Computer Science at Univali (2026 – 2030) and build side projects like the two below.
+I study Computer Science at Univali (2026 – 2030) and build side projects like the ones below.
 
 ---
 
@@ -21,12 +21,19 @@ A Mac app that turns the physical books you read into data, all local and offlin
 
 <br/>
 
-<a href="https://enzobreisc.github.io/lance-a-lance/"><img src="assets/lance-a-lance.png" width="100%" alt="lance a lance: where your games slip away" /></a>
+<a href="https://enzobreisc.github.io/hello/"><img src="assets/hello.png" width="100%" alt="hello.*: a game about the life of a developer" /></a>
 
-A chess game analyzer that shows where the advantage slipped away, running entirely in the browser.<br/>
-<sub>TypeScript · React · Vite · Stockfish · IndexedDB</sub>
+A game where a PC and its dev travel through six eras of programming, from Assembly to AI agents, and every answer is graded for real on the server.<br/>
+<sub>Laravel 13 · Inertia · React · PostgreSQL · Groq</sub>
 
-<a href="https://enzobreisc.github.io/lance-a-lance/"><b>Open the site →</b></a> &nbsp;·&nbsp; <a href="https://github.com/enzobreisc/lance-a-lance"><b>View on GitHub →</b></a>
+<a href="https://enzobreisc.github.io/hello/"><b>Play it →</b></a> &nbsp;·&nbsp; <a href="https://github.com/enzobreisc/hello"><b>View on GitHub →</b></a>
+
+<br/>
+
+<a href="https://enzobreisc.github.io/lance-a-lance/"><img src="assets/lance-a-lance.png" width="50%" alt="lance a lance: where your games slip away" /></a>
+
+<sub>A chess game analyzer that shows where the advantage slipped away, in the browser. TypeScript · React · Vite · Stockfish · IndexedDB</sub><br/>
+<sub><a href="https://enzobreisc.github.io/lance-a-lance/">Open the site →</a> &nbsp;·&nbsp; <a href="https://github.com/enzobreisc/lance-a-lance">View on GitHub →</a></sub>
 
 ---
 
